@@ -41,7 +41,7 @@ Assignment3/
 
 | Roll No. | Name   | Role         | Vercel URL         | GitHub URL             |
 | -------- | ------ | ------------ | ------------------ | ---------------------- |
-| 034      | Mujeeb | Solo student | Pending deployment | Pending repository URL |
+| 034      | Mujeeb | Solo student | [Vercel site](https://wad-cs324-two.vercel.app/) | [GitHub Pages site](https://mujeebarshad007.github.io/WAD-CS324/) |
 
 Replace the pending entries with the live Vercel URL and the Assignment 3 GitHub repository URL before submission.
 
