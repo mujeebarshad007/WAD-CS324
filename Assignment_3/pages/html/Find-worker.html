@@ -81,6 +81,53 @@
 
         <!-- Worker 1  -->
 
+
+        <!-- Bonus task 3 part -->
+
+
+        <section class="content-section" id="repair-planner">
+            <p class="small-heading">REPAIR CALL PLANNER</p>
+            <h2>Prepare to contact a worker</h2>
+            <p class="section-paragraph">
+                Choose the service and area, then describe the repair you need.
+            </p>
+
+            <form class="content-card worker-search-box" id="repair-planner-form">
+                <div class="two-column-layout">
+                    <div class="input-group">
+                        <label for="repair-service">Service</label>
+                        <select id="repair-service">
+                            <option value="">Choose a service</option>
+                            <option value="ac">AC technician</option>
+                            <option value="electrical">Electrician</option>
+                            <option value="plumbing">Plumber</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="repair-area">Area</label>
+                        <select id="repair-area">
+                            <option value="">Choose an area</option>
+                            <option value="gulgasht">Gulgasht, Multan</option>
+                            <option value="johar-town">Johar Town, Lahore</option>
+                            <option value="i9">I-9, Islamabad</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="repair-issue">What needs repair?</label>
+                    <textarea id="repair-issue" rows="3"></textarea>
+                </div>
+
+
+                <button class="action-button" type="submit">Prepare my call</button>
+            </form>
+
+            <div id="repair-result" aria-live="polite"></div>
+        </section>
+
+
         <section class="content-section" id="workers">
             <p class="small-heading">WORKER DIRECTORY</p>
             <h2>Explore local profiles</h2>
@@ -156,6 +203,7 @@
     <div id="site-footer"></div>
 
     <script src="../js/Script.js"></script>
+    <script src="../../bonuses/034_Mujeeb_bonus.js"></script>
     <script src="../js/shared.js"></script>
 </body>
 

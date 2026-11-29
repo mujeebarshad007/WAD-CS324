@@ -15,6 +15,7 @@ Assignment3/
 │       ├── plumber.jpeg
 │       └── wave.png
 ├── bonuses/
+│   └── 034_Mujeeb_bonus.js
 ├── formValidation/
 │   ├── 034_Mujeeb.html
 │   ├── 034_Mujeeb.css
@@ -59,8 +60,9 @@ Replace the pending entries with the live Vercel URL and the Assignment 3 GitHub
 
 ## Bonus 2: Persistent Navbar
 
-- Not implemented yet.
+- Implemented a light/dark theme toggle in the shared navbar. The selected theme is saved with `localStorage` and persists across page refreshes and navigation.
 
-## Bonus 3: Individual Bonus Implementations
+## Bonus 3: Individual Bonus Implementations As I am alone so this is self done
 
-- Not implemented yet; no individual bonus files have been added to `bonuses/`.
+- **034 Mujeeb — Repair Call Planner:**
+  lets a user choose a service and area, describe a repair, and view a matching worker's contact details or a no-match message. Implemented in `bonuses/034_Mujeeb_bonus.js` and added to the Find Worker page.
