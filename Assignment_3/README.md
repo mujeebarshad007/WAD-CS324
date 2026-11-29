@@ -39,15 +39,13 @@ Assignment3/
 
 # Demo URLs
 
-| Roll No. | Name   | Role         | Vercel URL         | GitHub URL             |
-| -------- | ------ | ------------ | ------------------ | ---------------------- |
+| Roll No. | Name   | Role         | Vercel URL                                       | GitHub URL                                                        |
+| -------- | ------ | ------------ | ------------------------------------------------ | ----------------------------------------------------------------- |
 | 034      | Mujeeb | Solo student | [Vercel site](https://wad-cs324-two.vercel.app/) | [GitHub Pages site](https://mujeebarshad007.github.io/WAD-CS324/) |
-
-Replace the pending entries with the live Vercel URL and the Assignment 3 GitHub repository URL before submission.
 
 # Contributions
 
-- **034 Mujeeb — Individual student:** developed the WASEELA Assignment 3 project with AI assistance, reviewed the implementation, and is responsible for understanding and explaining it during the viva.
+- **034 Mujeeb — Individual student:** developed the WASEELA Assignment 3 project.
 - **Part 1:** dynamic worker directory cards and service-area rows, shared navbar and footer, responsive hamburger menu, and lazy-loaded images.
 - **Part 2:** service and area filters, worker sorting, and shortlist interactions using event delegation, `.find()`, and `.reduce()`.
 - **Part 3:** individual worker-registration form with client-side validation for required fields, email, phone, experience, service selection, and availability.
@@ -56,7 +54,7 @@ Replace the pending entries with the live Vercel URL and the Assignment 3 GitHub
 
 ## Bonus 1: GitHub Open-Source Collaboration
 
-- Not attempted: this is an individual project, so there are no group members to contribute through pull requests. Confirm with the instructor whether this bonus may be skipped for a solo submission.
+- Not attempted as I am doing this project alone.
 
 ## Bonus 2: Persistent Navbar
 

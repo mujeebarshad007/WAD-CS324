@@ -564,26 +564,6 @@ body.dark-theme h3 {
   color: #f2f5f3;
 }
 
-#repair-result:empty {
-  display: none;
-}
-
-#repair-result:not(:empty) {
-  margin-top: 16px;
-  padding: 18px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--white);
-  color: var(--dark-green);
-  font-weight: bold;
-}
-
-body.dark-theme #repair-result:not(:empty) {
-  border-color: #52645d;
-  background-color: #26332f;
-  color: #f2f5f3;
-}
-
 /* Bonus task 3 css for the card to display after the feature  */
 #repair-result:empty {
   display: none;
