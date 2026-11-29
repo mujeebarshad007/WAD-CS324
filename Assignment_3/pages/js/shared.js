@@ -27,6 +27,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
     header.appendChild(menuButton);
 
+    //Bonus Task 2
+    const themeButton = document.createElement("button");
+    themeButton.type = "button";
+    themeButton.id = "theme-toggle";
+    themeButton.textContent = "Dark mode";
+    themeButton.setAttribute("aria-label", "Switch to dark theme");
+
+    header.appendChild(themeButton);
+
+    const savedTheme = localStorage.getItem("waseelaTheme");
+
+    if (savedTheme === "dark") {
+      document.body.classList.add("dark-theme");
+    }
+
+    themeButton.addEventListener("click", () => {
+      document.body.classList.toggle("dark-theme");
+
+      if (document.body.classList.contains("dark-theme")) {
+        localStorage.setItem("waseelaTheme", "dark");
+      } else {
+        localStorage.setItem("waseelaTheme", "light");
+      }
+    });
+
     //navigation
     const navigation = document.createElement("nav");
     navigation.className = "navigation-links";
