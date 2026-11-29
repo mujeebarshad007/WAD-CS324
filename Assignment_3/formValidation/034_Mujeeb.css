@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 30px;
+  background-color: #f5f2e8;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #173b37;
+}
+
+main {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 28px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label,
+legend {
+  font-weight: bold;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+}
+input:not([type="radio"]),
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #9aa9a2;
+  border-radius: 6px;
+}
+
+fieldset {
+  margin-bottom: 18px;
+  padding: 14px;
+  border: 1px solid #9aa9a2;
+  border-radius: 6px;
+}
+
+fieldset label {
+  display: inline-block;
+  margin: 12px 16px 0 0;
+}
+.error-message {
+  min-height: 18px;
+  margin: 5px 0 0;
+  color: #b42318;
+  font-size: 14px;
+}
+
+.invalid {
+  border: 2px solid #b42318 !important;
+}
+
+.valid {
+  border: 2px solid #218739 !important;
+}
+
+button {
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #17634f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
