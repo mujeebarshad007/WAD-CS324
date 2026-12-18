@@ -1,0 +1,16 @@
+{
+  "name": "1-todo",
+  "version": "1.0.0",
+  "description": "Todo application using Express",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.0.0",
+    "mongoose": "^9.13.4"
+  }
+}

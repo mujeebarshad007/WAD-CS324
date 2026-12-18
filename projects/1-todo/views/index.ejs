@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+
+<body>
+    <div class="tod-container">
+
+        <% todos.forEach(todo=> { %>
+
+            <h3>
+                <%= todo.title %>
+            </h3>
+
+            <p>
+                <%= todo.description %>
+            </p>
+
+            <p>
+                <%= todo.date %>
+            </p>
+
+            <button onclick='update (<%- JSON.stringify(todo)-%>)'>Edit</button>
+            <button onclick="Hello()">Remove</button>
+
+            <% }) %>
+
+    </div>
+    <script>
+
+        function update({ _id, title, description, date }) {
+            console.log("id, title, description, date");
+
+        }
+    </script>
+</body>
+
+</html>
