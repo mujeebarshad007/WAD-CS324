@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WASEELA | Create Profile</title>
+    <link rel="stylesheet" href="../css/create-profile.css">
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/ai.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="page-area">
+        <!-- Intro section  -->
+        <section class="welcome-area">
+            <div>
+                <p class="small-heading">CREATE YOUR PROFILE</p>
+                <h1>Start Your<br><span>WASEELA here </span></h1>
+            </div>
+            <p class="intro-paragraph">Describe your services, experience and the areas you cover. Check that your
+                contact details
+                and work information are accurate.</p>
+        </section>
+
+        <div class="profile-layout">
+            <section class="content-card" id="details">
+                <h2>Your details</h2>
+                <p class="section-paragraph">Complete each field to create your professional WASEELA profile.</p>
+
+
+                <!-- Form for filling details  -->
+
+                <!-- Final project: this form is sent to POST /api/workers by create-profile.js -->
+                <form id="profile-form">
+                    <fieldset>
+                        <legend>Personal information</legend>
+                        <div class="two-column-layout">
+                            <div class="input-group">
+                                <label for="name">Full name</label>
+                                <input id="name" type="text" placeholder="Your full name" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="phone">Phone number</label>
+                                <input id="phone" type="tel" placeholder="03XX XXXXXXX" required>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Work details</legend>
+                        <div class="two-column-layout">
+                            <div class="input-group">
+                                <label for="service">Main service</label>
+                                <select id="service" required>
+                                    <option value="">Choose a service</option>
+                                    <option value="ac">AC repair</option>
+                                    <option value="electrical">Electrical</option>
+                                    <option value="plumbing">Plumbing</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="experience">Experience in years</label>
+                                <input id="experience" type="number" min="0" max="60" placeholder="Years of experience"
+                                    required>
+                            </div>
+                            <div class="input-group">
+                                <label for="area">Service area</label>
+                                <select id="area" required>
+                                    <option value="">Choose an area</option>
+                                    <option value="gulgasht">Gulgasht, Multan</option>
+                                    <option value="johar-town">Johar Town, Lahore</option>
+                                    <option value="i9">I-9, Islamabad</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="languages">Languages</label>
+                                <input id="languages" type="text" placeholder="Urdu, Punjabi" required>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <div class="input-group">
+                        <label for="skills">Skills (separate with commas)</label>
+                        <input id="skills" type="text" placeholder="AC gas refilling, Split AC installation">
+                    </div>
+                    <div class="input-group">
+                        <label for="about">About your work</label>
+                        <textarea id="about" rows="5"
+                            placeholder="Describe your services and the types of jobs you handle." required></textarea>
+                    </div>
+                    <label class="agreement-check" for="consent">
+                        <input type="checkbox" id="consent" required>
+                        <span>I confirm that the information I entered is accurate.</span>
+                    </label>
+                    <div class="action-buttons">
+                        <button class="action-button" type="submit">Create My Profile</button>
+                        <button class="action-button" type="submit">Create My QR Card</button>
+                        <button class="action-button white-button" type="reset">Clear Form</button>
+                    </div>
+                    <!-- Success or error message after saving -->
+                    <p id="profile-status" class="form-status" aria-live="polite"></p>
+                </form>
+            </section>
+
+
+
+
+            <!-- Sample Profle cards  -->
+
+
+            <aside>
+                <article class="content-card">
+                    <p class="small-heading">WORKER PROFILE CARD</p>
+                    <div class="worker-summary">
+                        <img class="worker-photo" data-src="../../assets/images/ac technician1.jpg"
+                            alt="Muhammad Imran, AC technician" width="76" height="76">
+                        <div>
+                            <h2>Muhammad Imran</h2>
+                            <p>AC technician</p><span class="skill-label">Profile created</span>
+                        </div>
+                    </div>
+                    <div class="worker-facts">
+                        <p><span>Service area</span><strong>Gulgasht, Multan</strong></p>
+                        <p><span>Experience</span><strong>12 years</strong></p>
+                        <p><span>Languages</span><strong>Urdu, Punjabi</strong></p>
+                    </div>
+                    <h3>About this worker</h3>
+                    <p>AC repair and maintenance in Gulgasht, with 12 years of experience in servicing and water-leak
+                        repairs.</p>
+                </article>
+
+
+                <!-- Voice card: Final project AI feature 2 (Voice Profile Maker) -->
+                <section class="voice-introduction" id="voice-profile">
+                    <p class="small-heading">AI VOICE PROFILE MAKER</p>
+                    <h2>Introduce your work</h2>
+                    <p class="urdu-message" lang="ur" dir="rtl">اپنے ہنر کے بارے میں بتائیں</p>
+                    <!-- These bars move while the mic is listening (CSS animation) -->
+                    <div class="voice-bars" id="voice-bars" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <p>Tap the mic and say your name, phone number, service, area, years of experience and
+                        languages. AI fills the form for you.</p>
+                    <p class="voice-example">Example: “My name is Ahmed Khan, my number is 0300 1234567. I repair ACs
+                        in Multan for 7 years and do gas refilling. I speak Urdu and Punjabi.”</p>
+                    <div class="input-group">
+                        <label for="voice-language">I will speak in</label>
+                        <select id="voice-language">
+                            <option value="en-PK">English / Roman Urdu</option>
+                            <option value="ur-PK">Urdu</option>
+                        </select>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="action-button" type="button" id="voice-start">🎤 Start speaking</button>
+                        <button class="action-button white-button" type="button" id="voice-fill">Fill form with AI</button>
+                    </div>
+                    <div class="input-group">
+                        <label for="voice-transcript">What you said (you can edit or type here)</label>
+                        <textarea id="voice-transcript" rows="5" maxlength="3000"></textarea>
+                    </div>
+                    <p id="voice-status" class="form-status" aria-live="polite"></p>
+                </section>
+
+                <!-- Include card  -->
+                <section class="helpful-note">
+                    <h3>What to include</h3>
+                    <ol>
+                        <li>The services you provide</li>
+                        <li>Your practical work experience</li>
+                        <li>The areas you can travel to</li>
+                    </ol>
+                </section>
+            </aside>
+        </div>
+
+
+
+        <!-- Bottom cards  -->
+
+
+        <section class="content-section">
+            <p class="small-heading">A CLEAR WORKER PROFILE</p>
+            <h2>Information that helps households decide</h2>
+            <div class="three-column-layout">
+                <article class="content-card">
+                    <h3>Relevant skills</h3>
+                    <p>Explain the repairs and installations you can handle.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Practical experience</h3>
+                    <p>Describe your experience with the work you offer.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Clear service area</h3>
+                    <p>List the neighbourhoods you can reach for a job.</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Guidance Cards  -->
+
+        <section class="content-section">
+            <p class="small-heading">PROFILE GUIDANCE</p>
+            <h2>Before completing your details</h2>
+            <div class="two-column-layout">
+                <article class="content-card">
+                    <h3>What should I write about my work?</h3>
+                    <p>Include your trade, the jobs you handle and how long you have worked in the field.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Which contact number should I use?</h3>
+                    <p>Use a number where customers can reach you about work.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Which languages should I list?</h3>
+                    <p>Include the languages you can comfortably use when discussing a job.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Does a profile confirm identity?</h3>
+                    <p>No. A listed profile and an identity check are separate things.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer  -->
+
+
+    <div id="site-footer"></div>
+    <script src="../js/shared.js"></script>
+    <script src="../js/speech.js"></script>
+    <script src="../js/voice-profile.js"></script>
+    <script src="../js/create-profile.js"></script>
+</body>
+
+</html>
